@@ -23,6 +23,8 @@ public class QuestSwiimport {
         System.out.print("5. Rekayasa Perangkat Lunak: ");
         double rpl = input.nextDouble();
 
+        double rataRata = (strukturData + pbo + basisData + algoritma + rpl) / 5;
+
 
         
     }
