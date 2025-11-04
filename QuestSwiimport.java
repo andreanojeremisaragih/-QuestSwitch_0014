@@ -90,6 +90,18 @@ public class QuestSwiimport {
 
 
                      }
+
+
+                     if (nilaiPilihan >= 75) {
+                System.out.println(" Selamat! Anda dinyatakan *eligible* menjadi Asisten Dosen untuk mata kuliah " + namaMK + ".");
+            } else {
+                System.out.println(" Maaf, nilai Anda pada mata kuliah " + namaMK + " (" + nilaiPilihan + ") belum memenuhi syarat (≥75).");
+            }
+
+            } else {
+            System.out.println("Anda belum memenuhi syarat untuk mengikuti seleksi Asisten Dosen.");
+            System.out.println("Predikat minimal yang diperlukan adalah A (Sangat Baik) atau AB (Baik Sekali).");
+        }
             
 
 
@@ -98,5 +110,4 @@ public class QuestSwiimport {
 
         
     }
-}
 }
