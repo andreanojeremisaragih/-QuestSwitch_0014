@@ -40,6 +40,11 @@ public class QuestSwiimport {
             predikat = "C (Kurang)";
         }
 
+        System.out.print(" HASIL PENILAIAN ");
+        System.out.print("Nilai Rata-rata (IPK Sederhana): " + ipkSederhana);
+
+        System.out.print("Predikat: " + predikat);
+
 
 
         
