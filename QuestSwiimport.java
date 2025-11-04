@@ -30,7 +30,9 @@ public class QuestSwiimport {
         String predikat;
         if (ipkSederhana >= 3.75) {
             predikat = "A (Sangat Baik)";
-        }
+        } else if (ipkSederhana >= 3.50) {
+            predikat = "AB (Baik Sekali)";
+        } 
 
 
 
