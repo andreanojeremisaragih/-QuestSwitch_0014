@@ -20,6 +20,10 @@ public class QuestSwiimport {
         System.out.print("4. Algoritma dan Pemrograman: ");
         double algoritma = input.nextDouble();
 
+        System.out.print("5. Rekayasa Perangkat Lunak: ");
+        double rpl = input.nextDouble();
+
+
         
     }
 }
