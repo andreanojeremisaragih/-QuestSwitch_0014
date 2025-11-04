@@ -41,11 +41,11 @@ public class QuestSwiimport {
         }
 
         System.out.print(" HASIL PENILAIAN ");
-        System.out.print("Nilai Rata-rata (IPK Sederhana): " + ipkSederhana);
+        System.out.printf("Nilai Rata-rata (IPK Sederhana):   ", ipkSederhana);
 
         System.out.print("Predikat: " + predikat);
 
-        if (ipkSederhana >= 3.75) {
+        if (ipkSederhana >= 3.50) {
             System.out.println("\nAnda memenuhi syarat untuk melanjutkan seleksi Asisten Dosen.");
             System.out.println("Pilih mata kuliah yang ingin diajukan:");
             System.out.println("1. Struktur Data");
@@ -56,7 +56,6 @@ public class QuestSwiimport {
 
             System.out.print("Masukkan pilihan (1-5): ");
             int pilihan = input.nextInt();
-
 
             double nilaiPilihan = 0;
             String namaMK = "";
@@ -82,32 +81,28 @@ public class QuestSwiimport {
                     nilaiPilihan = rpl;
                     namaMK = "Rekayasa Perangkat Lunak";
                     break;
-                    
-                    default:
+
+                default:
                     System.out.println("Pilihan tidak valid.");
                     input.close();
                     return;
 
-
-                     }
-
-
-                     if (nilaiPilihan >= 75) {
-                System.out.println(" Selamat! Anda dinyatakan *eligible* menjadi Asisten Dosen untuk mata kuliah " + namaMK + ".");
-            } else {
-                System.out.println(" Maaf, nilai Anda pada mata kuliah " + namaMK + " (" + nilaiPilihan + ") belum memenuhi syarat (≥75).");
             }
 
+            if (nilaiPilihan >= 75) {
+                System.out.println(
+                        " Selamat! Anda dinyatakan *eligible* menjadi Asisten Dosen untuk mata kuliah " + namaMK + ".");
             } else {
-            System.out.println("Anda belum memenuhi syarat untuk mengikuti seleksi Asisten Dosen.");
+                System.out.println(" Maaf, nilai Anda pada mata kuliah " + namaMK + " (" + nilaiPilihan
+                        + ") belum memenuhi syarat (<75).");
+            }
+
+        } else {
+            System.out.println("/nAnda belum memenuhi syarat untuk mengikuti seleksi Asisten Dosen.");
             System.out.println("Predikat minimal yang diperlukan adalah A (Sangat Baik) atau AB (Baik Sekali).");
         }
-            
 
+        input.close();
 
-
-
-
-        
     }
 }
