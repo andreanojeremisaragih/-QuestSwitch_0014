@@ -61,6 +61,37 @@ public class QuestSwiimport {
             double nilaiPilihan = 0;
             String namaMK = "";
 
+            switch (pilihan) {
+                case 1:
+                    nilaiPilihan = strukturData;
+                    namaMK = "Struktur Data";
+                    break;
+                case 2:
+                    nilaiPilihan = pbo;
+                    namaMK = "Pemrograman Berorientasi Objek";
+                    break;
+                case 3:
+                    nilaiPilihan = basisData;
+                    namaMK = "Basis Data";
+                    break;
+                case 4:
+                    nilaiPilihan = algoritma;
+                    namaMK = "Algoritma dan Pemrograman";
+                    break;
+                case 5:
+                    nilaiPilihan = rpl;
+                    namaMK = "Rekayasa Perangkat Lunak";
+                    break;
+                    
+                    default:
+                    System.out.println("Pilihan tidak valid.");
+                    input.close();
+                    return;
+
+
+                     }
+            
+
 
 
 
