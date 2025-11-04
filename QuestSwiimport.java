@@ -27,6 +27,11 @@ public class QuestSwiimport {
 
         double ipkSederhana = (rataRata / 100) * 4;
 
+        String predikat;
+        if (ipkSederhana >= 3.75) {
+            predikat = "A (Sangat Baik)";
+        }
+
 
 
         
