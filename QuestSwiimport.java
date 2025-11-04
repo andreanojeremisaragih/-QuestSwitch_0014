@@ -58,6 +58,11 @@ public class QuestSwiimport {
             int pilihan = input.nextInt();
 
 
+            double nilaiPilihan = 0;
+            String namaMK = "";
+
+
+
 
 
         
