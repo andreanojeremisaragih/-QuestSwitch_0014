@@ -25,6 +25,9 @@ public class QuestSwiimport {
 
         double rataRata = (strukturData + pbo + basisData + algoritma + rpl) / 5;
 
+        double ipkSederhana = (rataRata / 100) * 4;
+
+
 
         
     }
