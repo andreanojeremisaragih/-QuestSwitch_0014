@@ -14,6 +14,12 @@ public class QuestSwiimport {
         System.out.print("2. Pemrograman Berorientasi Objek: ");
         double pbo = input.nextDouble();
 
+        System.out.print("3. Basis Data: ");
+        double basisData = input.nextDouble();
+
+        System.out.print("4. Algoritma dan Pemrograman: ");
+        double algoritma = input.nextDouble();
+
         
     }
 }
