@@ -45,8 +45,22 @@ public class QuestSwiimport {
 
         System.out.print("Predikat: " + predikat);
 
+        if (ipkSederhana >= 3.75) {
+            System.out.println("\nAnda memenuhi syarat untuk melanjutkan seleksi Asisten Dosen.");
+            System.out.println("Pilih mata kuliah yang ingin diajukan:");
+            System.out.println("1. Struktur Data");
+            System.out.println("2. Pemrograman Berorientasi Objek");
+            System.out.println("3. Basis Data");
+            System.out.println("4. Algoritma dan Pemrograman");
+            System.out.println("5. Rekayasa Perangkat Lunak");
+
+            System.out.print("Masukkan pilihan (1-5): ");
+            int pilihan = input.nextInt();
+
+
 
 
         
     }
+}
 }
