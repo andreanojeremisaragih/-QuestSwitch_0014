@@ -32,6 +32,8 @@ public class QuestSwiimport {
             predikat = "A (Sangat Baik)";
         } else if (ipkSederhana >= 3.50) {
             predikat = "AB (Baik Sekali)";
+        } else if (ipkSederhana >= 3.00) {
+            predikat = "B (Baik)";
         } 
 
 
