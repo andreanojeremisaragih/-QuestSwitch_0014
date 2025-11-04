@@ -8,6 +8,12 @@ public class QuestSwiimport {
         System.out.println("sistem seleksi asdos");
         System.out.println("Masukkan nilai akhir (0 - 100) untuk setiap mata kuliah:");
 
+        System.out.print("1. Struktur Data: ");
+        double strukturData = input.nextDouble();
+
+        System.out.print("2. Pemrograman Berorientasi Objek: ");
+        double pbo = input.nextDouble();
+
         
     }
 }
