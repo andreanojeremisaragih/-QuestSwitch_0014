@@ -46,7 +46,7 @@ public class QuestSwiimport {
         System.out.print("Predikat: " + predikat);
 
         if (ipkSederhana >= 3.50) {
-            System.out.println("\nAnda memenuhi syarat untuk melanjutkan seleksi Asisten Dosen.");
+            System.out.println("Anda memenuhi syarat untuk melanjutkan seleksi Asisten Dosen.");
             System.out.println("Pilih mata kuliah yang ingin diajukan:");
             System.out.println("1. Struktur Data");
             System.out.println("2. Pemrograman Berorientasi Objek");
@@ -98,7 +98,7 @@ public class QuestSwiimport {
             }
 
         } else {
-            System.out.println("/nAnda belum memenuhi syarat untuk mengikuti seleksi Asisten Dosen.");
+            System.out.println("Anda belum memenuhi syarat untuk mengikuti seleksi Asisten Dosen.");
             System.out.println("Predikat minimal yang diperlukan adalah A (Sangat Baik) atau AB (Baik Sekali).");
         }
 
